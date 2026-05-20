@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Visor de Página",
-  description: "Visor de página fullscreen",
+  title: "LCF - LIGA CALDENSE DE FUTBOL",
+  description: "LCF - Liga Caldense de Fútbol",
   icons: {
-    icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
+    icon: "/logo.png",
   },
 };
 
